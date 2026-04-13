@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Overthrow Chess — User Tutorial</title>
+  <meta
+    name="description"
+    content="Quick user tutorial for installing Overthrow Chess, playing a match, and reviewing implemented features."
+  />
+  <link rel="icon" type="image/png" href="assets/app-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Overthrow Chess home">
+        <img src="assets/app-icon.png" alt="Overthrow Chess app icon" />
+        <span>Overthrow Chess</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">About</a>
+        <a class="active" href="tutorial.html">Tutorial</a>
+        <a href="team.html">Team</a>
+        <a href="download.html">Download</a>
+      </nav>
+      <a class="nav-cta" href="download.html">Get the app</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding-bottom: 30px;">
+      <div class="container">
+        <div class="eyebrow"><span class="dot"></span> User tutorial</div>
+        <h1 class="display">From install to<br/><span class="accent">first analysis</span></h1>
+        <p class="lede">
+          This quick-start tutorial is written for Demo Day reviewers and first-time users. Follow these steps to
+          install the app, play a match, and review currently available features.
+        </p>
+      </div>
+    </section>
+
+    <section style="padding-top: 20px;">
+      <div class="container">
+        <div class="steps">
+          <article class="step">
+            <div class="num">1</div>
+            <div>
+              <h3>Install and launch</h3>
+              <p>
+                Download the Android APK from the Download page, open the package on your device, and complete the normal
+                installation prompts. On first launch, allow network access so matchmaking and account services can connect.
+              </p>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="num">2</div>
+            <div>
+              <h3>Create your account</h3>
+              <p>
+                Sign up using the in-app authentication flow and choose your player name. This name is used in matches,
+                stats, and leaderboard views. If you already have credentials, use sign-in instead.
+              </p>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="num">3</div>
+            <div>
+              <h3>Choose mode and time control</h3>
+              <p>
+                Use Play Online for matchmaking or Play AI for a bot game. Time controls are grouped into bullet, blitz,
+                and rapid options. Daily options are visible but currently marked as coming soon.
+              </p>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="num">4</div>
+            <div>
+              <h3>Enter the queue</h3>
+              <p>
+                Tap Play to join matchmaking. When paired, the game board opens automatically. If you are testing with a
+                teammate, use the Friends tab challenge flow to start a direct match instead of public queueing.
+              </p>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="num">5</div>
+            <div>
+              <h3>Play a full match</h3>
+              <p>
+                Move pieces via drag or tap controls. During online games you can use in-game chat, and voice controls are
+                available when supported by your build/device and enabled in settings.
+              </p>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="num">6</div>
+            <div>
+              <h3>Open post-game analysis</h3>
+              <p>
+                From the result overlay of a completed online game, open the review screen to replay moves and inspect
+                analysis output attached to the game.
+              </p>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="num">7</div>
+            <div>
+              <h3>Check rating and history</h3>
+              <p>
+                Visit the Stats tab to see recent matches, rating trends, and mode filters. Leaderboard cards appear for
+                modes where you have completed games and rank data is available.
+              </p>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="num">8</div>
+            <div>
+              <h3>Repeat with a second match</h3>
+              <p>
+                Repeat with either another online match, an AI game, or puzzle mode (Puzzle Rush / Random Puzzle) to
+                evaluate additional implemented flows.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-head" style="margin-top: 80px; margin-bottom: 20px;">
+          <h2>Current Limitations & Tips</h2>
+          <p>Important notes for reviewers so test results line up with current implementation status.</p>
+        </div>
+        <ul class="checklist">
+          <li>If matchmaking appears slow, verify network connection and retry queue entry.</li>
+          <li>If APK installation is blocked, enable installation from trusted source in Android settings.</li>
+          <li>Daily time controls are currently shown as coming soon and are not playable.</li>
+          <li>Some puzzle and game-mode entries are labeled under construction and are not fully implemented yet.</li>
+          <li>If voice controls are unavailable, check permissions and test on a supported non-Expo-Go build/device.</li>
+        </ul>
+
+        <div style="text-align: center; margin-top: 30px;">
+          <a class="btn primary" href="download.html">Go to download page</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 Overthrow Chess · University of Utah Capstone</div>
+      <div class="links">
+        <a href="index.html">About</a>
+        <a href="tutorial.html">Tutorial</a>
+        <a href="team.html">Team</a>
+        <a href="download.html">Download</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

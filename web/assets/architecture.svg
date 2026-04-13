@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="780" viewBox="0 0 1400 780" role="img" aria-label="Overthrow Chess architecture diagram">
+  <rect width="1400" height="780" fill="#0b0c10"/>
+  <g font-family="Arial, sans-serif" fill="#f5f5f7">
+    <text x="700" y="54" text-anchor="middle" font-size="30" font-weight="700">Overthrow Chess High-Level Architecture</text>
+    <text x="700" y="86" text-anchor="middle" font-size="16" fill="#a1a1aa">Mobile clients, real-time game services, storage, and analysis pipeline</text>
+  </g>
+
+  <g stroke="#2a2b30" stroke-width="2" fill="#15171e">
+    <rect x="80" y="180" width="250" height="130" rx="18"/>
+    <rect x="80" y="380" width="250" height="130" rx="18"/>
+
+    <rect x="440" y="180" width="280" height="150" rx="18"/>
+    <rect x="440" y="390" width="280" height="150" rx="18"/>
+
+    <rect x="840" y="130" width="220" height="120" rx="18"/>
+    <rect x="840" y="300" width="220" height="120" rx="18"/>
+    <rect x="840" y="470" width="220" height="120" rx="18"/>
+
+    <rect x="1140" y="260" width="200" height="160" rx="18"/>
+  </g>
+
+  <g font-family="Arial, sans-serif" fill="#f5f5f7" font-size="18">
+    <text x="205" y="235" text-anchor="middle" font-weight="700">iOS Client</text>
+    <text x="205" y="262" text-anchor="middle" fill="#a1a1aa" font-size="14">React Native + Expo</text>
+
+    <text x="205" y="435" text-anchor="middle" font-weight="700">Android Client</text>
+    <text x="205" y="462" text-anchor="middle" fill="#a1a1aa" font-size="14">React Native + Expo</text>
+
+    <text x="580" y="225" text-anchor="middle" font-weight="700">Go API / Auth Service</text>
+    <text x="580" y="255" text-anchor="middle" fill="#a1a1aa" font-size="14">REST endpoints, session management, user metadata</text>
+
+    <text x="580" y="435" text-anchor="middle" font-weight="700">Real-Time Game Service</text>
+    <text x="580" y="465" text-anchor="middle" fill="#a1a1aa" font-size="14">WebSockets, move validation, ratings updates</text>
+
+    <text x="950" y="180" text-anchor="middle" font-weight="700">PostgreSQL</text>
+    <text x="950" y="205" text-anchor="middle" fill="#a1a1aa" font-size="14">Users, games, stats</text>
+
+    <text x="950" y="350" text-anchor="middle" font-weight="700">Redis</text>
+    <text x="950" y="375" text-anchor="middle" fill="#a1a1aa" font-size="14">Transient game/session state</text>
+
+    <text x="950" y="520" text-anchor="middle" font-weight="700">coturn / WebRTC Relay</text>
+    <text x="950" y="545" text-anchor="middle" fill="#a1a1aa" font-size="14">Voice/video NAT traversal</text>
+
+    <text x="1240" y="320" text-anchor="middle" font-weight="700">Stockfish + Analysis</text>
+    <text x="1240" y="347" text-anchor="middle" fill="#a1a1aa" font-size="14">Post-game evaluation</text>
+    <text x="1240" y="369" text-anchor="middle" fill="#a1a1aa" font-size="14">Move classification pipeline</text>
+  </g>
+
+  <g stroke="#ff8616" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <path d="M330 245 H440"/>
+    <path d="M330 445 H440"/>
+    <path d="M720 230 H840"/>
+    <path d="M720 430 H840"/>
+    <path d="M1060 530 H1140"/>
+    <path d="M720 430 H1140"/>
+  </g>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#ff8616"/>
+    </marker>
+  </defs>
+</svg>

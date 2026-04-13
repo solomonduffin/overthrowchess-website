@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Overthrow Chess — About</title>
+  <meta
+    name="description"
+    content="Overthrow Chess is a University of Utah capstone mobile chess app with online matchmaking, AI games, puzzle modes, and post-game review."
+  />
+  <link rel="icon" type="image/png" href="assets/app-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Overthrow Chess home">
+        <img src="assets/app-icon.png" alt="Overthrow Chess app icon" />
+        <span>Overthrow Chess</span>
+      </a>
+      <nav class="nav-links">
+        <a class="active" href="index.html">About</a>
+        <a href="tutorial.html">Tutorial</a>
+        <a href="team.html">Team</a>
+        <a href="download.html">Download</a>
+      </nav>
+      <a class="nav-cta" href="download.html">Get the app</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow"><span class="dot"></span> University of Utah · Capstone 2026</div>
+        <h1 class="display">Overthrow Chess</h1>
+        <p class="lede">
+          A mobile-first chess app focused on practical play loops: <strong>online matchmaking</strong>, AI games,
+          friend challenges, puzzle training, and post-game review.
+        </p>
+        <div class="hero-cta">
+          <a class="btn primary" href="download.html">Download</a>
+          <a class="btn" href="tutorial.html">Read the user tutorial</a>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top: 30px;">
+      <div class="container">
+        <div class="section-head">
+          <h2>Project Overview</h2>
+          <p>
+            Overthrow Chess is our University of Utah capstone project. The current build centers on everyday mobile
+            chess tasks: signing in, entering an online queue, playing live games, reviewing finished games, and tracking
+            progress in a stats dashboard.
+          </p>
+        </div>
+
+        <div class="prose">
+          <p>
+            Implemented user-facing flows include online matchmaking (bullet/blitz/rapid style controls), AI games,
+            friend requests/challenges, game chat, puzzle rush/random modes, board customization, and move-by-move
+            review for completed online games. Several screens also exist for upcoming work (for example most variant
+            game modes, daily games, and some puzzle submodes).
+          </p>
+          <p>
+            The app uses a React Native + Expo client with a Go backend. Real-time games are synchronized over WebSockets,
+            game/session coordination uses Redis, and persistent data is stored in PostgreSQL. Review analysis is generated
+            through the server-side analysis pipeline.
+          </p>
+        </div>
+
+        <div class="intro-grid">
+          <article class="info-card">
+            <h3>Problem</h3>
+            <p>
+              Chess workflows are often spread across separate tools, especially on mobile where queueing, gameplay,
+              and review can feel disconnected.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>Solution</h3>
+            <p>
+              Overthrow Chess combines these steps in one mobile app, with currently implemented features prioritized
+              around online play, social challenges, puzzles, and review.
+            </p>
+          </article>
+        </div>
+
+        <div class="diagram-card">
+          <img src="assets/architecture.svg" alt="System architecture diagram for Overthrow Chess" />
+          <p class="caption">
+            Figure: High-level architecture connecting mobile clients, Go API/game server, Redis, PostgreSQL, and
+            analysis/real-time services.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <h2>Core Capabilities</h2>
+          <p>Features present in the current capstone codebase.</p>
+        </div>
+
+        <div class="features">
+          <div class="feature">
+            <div class="icon">♟</div>
+            <h3>Online Match Queue</h3>
+            <p>Authenticated users can queue for live games with selectable time controls, including 960-specific queueing paths.</p>
+          </div>
+          <div class="feature">
+            <div class="icon">⚡</div>
+            <h3>Real-Time Board Sync</h3>
+            <p>WebSocket state updates and optimistic UI keep move latency low and gameplay responsive.</p>
+          </div>
+          <div class="feature">
+            <div class="icon">📈</div>
+            <h3>Game Review</h3>
+            <p>Completed online games can be replayed move-by-move with analysis data shown in the review screen.</p>
+          </div>
+          <div class="feature">
+            <div class="icon">🎙</div>
+            <h3>Social Play</h3>
+            <p>Friends tab supports requests, challenge flows, and in-game text chat. Voice chat controls are available when supported.</p>
+          </div>
+          <div class="feature">
+            <div class="icon">🏆</div>
+            <h3>Leaderboards & Stats</h3>
+            <p>Stats views include history, rating trends, and per-mode leaderboard lookups for modes with completed games.</p>
+          </div>
+          <div class="feature">
+            <div class="icon">🧩</div>
+            <h3>Puzzle Training</h3>
+            <p>Puzzle Rush and Random Puzzle are playable; additional puzzle flows are present but marked under construction.</p>
+          </div>
+        </div>
+
+        <ul class="checklist">
+          <li>Implemented now: auth, online queue, AI games, friends/challenges, game chat, stats, puzzle rush/random, board customization</li>
+          <li>Implemented now: review screen and analysis fetch for completed online games</li>
+          <li>In progress: most alternate game modes on the Game Modes screen</li>
+          <li>In progress: daily time controls and several puzzle submodes marked under construction</li>
+        </ul>
+      </div>
+    </section>
+
+    <section style="padding-top: 0;">
+      <div class="container">
+        <div class="section-head">
+          <h2>Representative Screens</h2>
+          <p>
+            Actual screenshots from the current app build (no mockups), mapped to the six requested areas.
+          </p>
+        </div>
+        <div class="screenshot-grid">
+          <div class="shot-card">
+            <img src="assets/screenshots/app-screen-01.png" alt="Home screen lobby screenshot" />
+            <h3>1. Home Screen Lobby</h3>
+            <p>Primary entry point for queueing, mode selection, and overall navigation into matches.</p>
+          </div>
+          <div class="shot-card">
+            <img src="assets/screenshots/app-screen-02.png" alt="Board customization screenshot" />
+            <h3>2. Board Customization</h3>
+            <p>Theme and board appearance controls that let users personalize visual gameplay preferences.</p>
+          </div>
+          <div class="shot-card">
+            <img src="assets/screenshots/app-screen-03.png" alt="Stats dashboard screenshot" />
+            <h3>3. Stats Dashboard</h3>
+            <p>Ratings and performance overview for tracking progress across supported time controls.</p>
+          </div>
+          <div class="shot-card">
+            <img src="assets/screenshots/app-screen-04.png" alt="Friends screen screenshot" />
+            <h3>4. Friends</h3>
+            <p>Social hub for finding friends, viewing activity, and initiating direct match interactions.</p>
+          </div>
+          <div class="shot-card">
+            <img src="assets/screenshots/app-screen-05.png" alt="In-game view screenshot" />
+            <h3>5. In-Game View</h3>
+            <p>Live board experience with clocks, legal move interaction, and active match controls.</p>
+          </div>
+          <div class="shot-card">
+            <img src="assets/screenshots/app-screen-06.png" alt="Puzzles screenshot" />
+            <h3>6. Puzzles</h3>
+            <p>Tactics training mode for rapid pattern practice and ongoing improvement outside ranked play.</p>
+          </div>
+        </div>
+
+        <div class="section-head" style="margin-top: 64px; margin-bottom: 24px;">
+          <h2>Technology Stack</h2>
+          <p>Primary frameworks and services used in the current implementation.</p>
+        </div>
+        <div class="tech">
+          <span class="chip">React Native</span>
+          <span class="chip">Expo</span>
+          <span class="chip">TypeScript</span>
+          <span class="chip">Go</span>
+          <span class="chip">WebSockets</span>
+          <span class="chip">PostgreSQL</span>
+          <span class="chip">Redis</span>
+          <span class="chip">Docker</span>
+          <span class="chip">Nginx</span>
+          <span class="chip">WebRTC + coturn</span>
+          <span class="chip">Stockfish</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 Overthrow Chess · University of Utah Capstone</div>
+      <div class="links">
+        <a href="index.html">About</a>
+        <a href="tutorial.html">Tutorial</a>
+        <a href="team.html">Team</a>
+        <a href="download.html">Download</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
